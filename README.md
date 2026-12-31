@@ -10,7 +10,7 @@
 
 ## About this project
 
-AssetFlow is the base of an asset management system that a team of 12 interns built at the Airports Authority of India (AAI) in 2026. I was a full-stack developer on that team.
+AssetFlow is the base of an asset management system that a team of interns built at the Airports Authority of India (AAI) in 2026. I was a full-stack developer on that team.
 
 This is the public edition. It has no AAI data, no AAI branding and no link to any AAI system, and it is not an official AAI product. Every person, device, serial number and address in it is made up.
 
@@ -80,6 +80,6 @@ Both run on every push.
 
 ## Team
 
-Agneay B Nair, Chetan Kumar G, Ganath Avinash G R, Yamuna S, C S Deeraj, Raaghav Vel P, Yogeshwari S, Viveka S, Divya Shree R, Yamuna K, Cynthia M and M. A. Kaushik.
+As listed on the credits page of the original app: Agneay B Nair, Chetan Kumar G, Ganath Avinash G R, Yamuna S, C S Deeraj, Raaghav Vel P, Yogeshwari S, Viveka S, Divya Shree R, Yamuna K, Cynthia M and M. A. Kaushik.
 
 No licence has been granted for reuse, because this was a team project.
