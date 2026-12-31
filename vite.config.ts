@@ -8,8 +8,13 @@ export default defineConfig({
   plugins: [
     tailwindcss(),
     tsConfigPaths({ projects: ["./tsconfig.json"] }),
-    // Builds a static single-page app, so any static host can serve it.
-    tanstackStart({ spa: { enabled: true, prerender: { outputPath: "/index.html" } } }),
+    // Builds static files, so any static host can serve it: a ready-made start page,
+    // and one shell (_shell.html) for every other address.
+    tanstackStart({
+      spa: { enabled: true, maskPath: "/?shell" },
+      prerender: { enabled: true, crawlLinks: false, autoStaticPathsDiscovery: false },
+      pages: [{ path: "/" }],
+    }),
     react(),
   ],
   server: { port: 8080 },
