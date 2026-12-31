@@ -2,6 +2,8 @@
 
 **Know what IT equipment you own, who has it, and when it comes back.**
 
+[![CI](https://github.com/Ganath-Avinash/AssetFlow/actions/workflows/ci.yml/badge.svg)](https://github.com/Ganath-Avinash/AssetFlow/actions/workflows/ci.yml)
+
 [**Open the live demo**](https://assetflow-ganath.vercel.app) · no account needed
 
 ![Dashboard with asset counts, recent assignments and an activity feed](docs/dashboard.png)
